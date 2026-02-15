@@ -1,0 +1,27 @@
+# Implementation Plan - Multi-step Survey Form Implementation
+
+## Phase 1: Form Engine & Base Layout
+- [ ] Task: Create the survey form store and context to manage multi-step state.
+    - [ ] Define the `SurveyFormState` type.
+    - [ ] Implement a provider to share state across steps.
+- [ ] Task: Build the `SurveyStepper` layout component.
+    - [ ] Implement paginated "Next" and "Back" navigation logic.
+    - [ ] Create a visual progress indicator component.
+- [ ] Task: Conductor - User Manual Verification 'Phase 1: Form Engine & Base Layout' (Protocol in workflow.md)
+
+## Phase 2: Dynamic Inputs & Validation
+- [ ] Task: Implement text-based question components (Short Text, Paragraph).
+    - [ ] Write tests for Zod validation of text inputs.
+    - [ ] Create reusable shadcn/ui-based form fields.
+- [ ] Task: Integrate file upload component with Supabase Storage.
+    - [ ] Implement the `FileUploader` component with progress feedback.
+    - [ ] Write tests for successful upload and link generation.
+- [ ] Task: Conductor - User Manual Verification 'Phase 2: Dynamic Inputs & Validation' (Protocol in workflow.md)
+
+## Phase 3: Step-by-Step Persistence
+- [ ] Task: Implement server actions for incremental survey saving.
+    - [ ] Create `saveSurveyStep` action in `src/app/(dashboard)/surveys/actions.ts`.
+    - [ ] Ensure the action updates the `submissions` table in PostgreSQL via Drizzle.
+- [ ] Task: Finalize the submission review and completion screen.
+    - [ ] Implement a "Summary" step for final verification before closing the survey.
+- [ ] Task: Conductor - User Manual Verification 'Phase 3: Step-by-Step Persistence' (Protocol in workflow.md)
