@@ -4,7 +4,7 @@
 - [x] Task: Initialize Next.js 15 project with TypeScript and Tailwind CSS v4. (35b9c87)
 - [x] Task: Install core dependencies (Drizzle ORM, Zod, Framer Motion, Lucide React, React Hook Form). (55c5507)
 - [x] Task: Initialize shadcn/ui and install base components (Button, Input, Card, Sheet, Sonner, Separator). (25640ee)
-- [ ] Task: Conductor - User Manual Verification 'Phase 1: Environment Setup & Scaffolding' (Protocol in workflow.md)
+- [~] Task: Conductor - User Manual Verification 'Phase 1: Environment Setup & Scaffolding' (Protocol in workflow.md)
 
 ## Phase 2: Supabase Integration
 - [ ] Task: Configure Supabase environment variables and client instance.
