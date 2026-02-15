@@ -13,7 +13,7 @@
 - [x] Task: Conductor - User Manual Verification 'Phase 2: Supabase Integration' (Protocol in workflow.md)
 
 ## Phase 3: Core Layout & Navigation
-- [~] Task: Implement the Root Layout with a responsive Sidebar using shadcn/ui Sheet/SheetContent.
+- [x] Task: Implement the Root Layout with a responsive Sidebar using shadcn/ui Sheet/SheetContent. (6f0ff14)
 - [ ] Task: Apply professional, muted-tone theme and typography.
 - [ ] Task: Create placeholder pages for Surveys, LPJ Reports, and Dashboard.
 - [ ] Task: Conductor - User Manual Verification 'Phase 3: Core Layout & Navigation' (Protocol in workflow.md)
