@@ -15,5 +15,5 @@
 ## Phase 3: Core Layout & Navigation
 - [x] Task: Implement the Root Layout with a responsive Sidebar using shadcn/ui Sheet/SheetContent. (6f0ff14)
 - [x] Task: Apply professional, muted-tone theme and typography. (f7452cd)
-- [~] Task: Create placeholder pages for Surveys, LPJ Reports, and Dashboard.
+- [x] Task: Create placeholder pages for Surveys, LPJ Reports, and Dashboard. (407d084)
 - [ ] Task: Conductor - User Manual Verification 'Phase 3: Core Layout & Navigation' (Protocol in workflow.md)
