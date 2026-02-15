@@ -7,7 +7,7 @@
 - [x] Task: Conductor - User Manual Verification 'Phase 1: Environment Setup & Scaffolding' (Protocol in workflow.md)
 
 ## Phase 2: Supabase Integration
-- [~] Task: Configure Supabase environment variables and client instance.
+- [x] Task: Configure Supabase environment variables and client instance. (bab9d0f)
 - [ ] Task: Implement Authentication Middleware for protected routes.
 - [ ] Task: Create Auth pages (Login/Sign Up) with React Hook Form and Zod validation.
 - [ ] Task: Conductor - User Manual Verification 'Phase 2: Supabase Integration' (Protocol in workflow.md)
