@@ -1,7 +1,7 @@
 # Implementation Plan - Foundation: Authentication and Project Scaffolding
 
 ## Phase 1: Environment Setup & Scaffolding
-- [ ] Task: Initialize Next.js 15 project with TypeScript and Tailwind CSS v4.
+- [~] Task: Initialize Next.js 15 project with TypeScript and Tailwind CSS v4.
 - [ ] Task: Install core dependencies (Drizzle ORM, Zod, Framer Motion, Lucide React, React Hook Form).
 - [ ] Task: Initialize shadcn/ui and install base components (Button, Input, Card, Sheet, Toast, Separator).
 - [ ] Task: Conductor - User Manual Verification 'Phase 1: Environment Setup & Scaffolding' (Protocol in workflow.md)
