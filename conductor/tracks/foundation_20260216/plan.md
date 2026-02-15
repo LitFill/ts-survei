@@ -6,11 +6,11 @@
 - [x] Task: Initialize shadcn/ui and install base components (Button, Input, Card, Sheet, Sonner, Separator). (25640ee)
 - [x] Task: Conductor - User Manual Verification 'Phase 1: Environment Setup & Scaffolding' (Protocol in workflow.md)
 
-## Phase 2: Supabase Integration
+## Phase 2: Supabase Integration [checkpoint: 6447cee]
 - [x] Task: Configure Supabase environment variables and client instance. (bab9d0f)
 - [x] Task: Implement Authentication Middleware for protected routes. (1049cf5)
 - [x] Task: Create Auth pages (Login/Sign Up) with React Hook Form and Zod validation. (8363e39)
-- [~] Task: Conductor - User Manual Verification 'Phase 2: Supabase Integration' (Protocol in workflow.md)
+- [x] Task: Conductor - User Manual Verification 'Phase 2: Supabase Integration' (Protocol in workflow.md)
 
 ## Phase 3: Core Layout & Navigation
 - [ ] Task: Implement the Root Layout with a responsive Sidebar using shadcn/ui Sheet/SheetContent.
