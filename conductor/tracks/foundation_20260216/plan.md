@@ -1,0 +1,19 @@
+# Implementation Plan - Foundation: Authentication and Project Scaffolding
+
+## Phase 1: Environment Setup & Scaffolding
+- [ ] Task: Initialize Next.js 15 project with TypeScript and Tailwind CSS v4.
+- [ ] Task: Install core dependencies (Drizzle ORM, Zod, Framer Motion, Lucide React, React Hook Form).
+- [ ] Task: Initialize shadcn/ui and install base components (Button, Input, Card, Sheet, Toast, Separator).
+- [ ] Task: Conductor - User Manual Verification 'Phase 1: Environment Setup & Scaffolding' (Protocol in workflow.md)
+
+## Phase 2: Supabase Integration
+- [ ] Task: Configure Supabase environment variables and client instance.
+- [ ] Task: Implement Authentication Middleware for protected routes.
+- [ ] Task: Create Auth pages (Login/Sign Up) with React Hook Form and Zod validation.
+- [ ] Task: Conductor - User Manual Verification 'Phase 2: Supabase Integration' (Protocol in workflow.md)
+
+## Phase 3: Core Layout & Navigation
+- [ ] Task: Implement the Root Layout with a responsive Sidebar using shadcn/ui Sheet/SheetContent.
+- [ ] Task: Apply professional, muted-tone theme and typography.
+- [ ] Task: Create placeholder pages for Surveys, LPJ Reports, and Dashboard.
+- [ ] Task: Conductor - User Manual Verification 'Phase 3: Core Layout & Navigation' (Protocol in workflow.md)
