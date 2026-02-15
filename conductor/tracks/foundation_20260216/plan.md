@@ -9,7 +9,7 @@
 ## Phase 2: Supabase Integration
 - [x] Task: Configure Supabase environment variables and client instance. (bab9d0f)
 - [x] Task: Implement Authentication Middleware for protected routes. (1049cf5)
-- [ ] Task: Create Auth pages (Login/Sign Up) with React Hook Form and Zod validation.
+- [~] Task: Create Auth pages (Login/Sign Up) with React Hook Form and Zod validation.
 - [ ] Task: Conductor - User Manual Verification 'Phase 2: Supabase Integration' (Protocol in workflow.md)
 
 ## Phase 3: Core Layout & Navigation
