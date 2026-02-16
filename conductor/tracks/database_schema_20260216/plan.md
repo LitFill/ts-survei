@@ -1,6 +1,6 @@
 # Implementation Plan - Core Database Schema & Drizzle Integration
 
-## Phase 1: Drizzle Setup & Base Schema
+## Phase 1: Drizzle Setup & Base Schema [checkpoint: dd72bb8]
 - [x] Task: Configure Drizzle Kit and establish connection to Supabase PostgreSQL. (f066428)
     - [ ] Create `drizzle.config.ts`.
     - [ ] Set up database connection utility in `src/db/index.ts`.
