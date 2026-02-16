@@ -25,3 +25,6 @@
     - [ ] Run `drizzle-kit generate`.
     - [ ] Run `drizzle-kit push` or `migrate` to update the Supabase instance.
 - [ ] Task: Conductor - User Manual Verification 'Phase 3: LPJ Reporting & Attachments' (Protocol in workflow.md)
+
+## Phase: Review Fixes
+- [x] Task: Apply review suggestions (f6de160)
