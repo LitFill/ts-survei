@@ -1,7 +1,7 @@
 # Implementation Plan - Multi-step Survey Form Implementation
 
 ## Phase 1: Form Engine & Base Layout
-- [ ] Task: Create the survey form store and context to manage multi-step state.
+- [x] Task: Create the survey form store and context to manage multi-step state. (5c85298)
     - [ ] Define the `SurveyFormState` type.
     - [ ] Implement a provider to share state across steps.
 - [ ] Task: Build the `SurveyStepper` layout component.
