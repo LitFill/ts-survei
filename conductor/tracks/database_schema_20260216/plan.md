@@ -21,7 +21,7 @@
 - [x] Task: Implement `lpj_reports` and `attachments` table schemas. (87b0c1b)
     - [ ] Write tests for LPJ report creation and attachment metadata.
     - [ ] Define tables in `src/db/schema/lpj.ts`, including transaction fields.
-- [ ] Task: Generate and apply initial database migrations.
+- [x] Task: Generate and apply initial database migrations. (a1ec2df)
     - [ ] Run `drizzle-kit generate`.
     - [ ] Run `drizzle-kit push` or `migrate` to update the Supabase instance.
 - [ ] Task: Conductor - User Manual Verification 'Phase 3: LPJ Reporting & Attachments' (Protocol in workflow.md)
