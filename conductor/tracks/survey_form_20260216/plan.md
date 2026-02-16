@@ -4,7 +4,7 @@
 - [x] Task: Create the survey form store and context to manage multi-step state. (5c85298)
     - [ ] Define the `SurveyFormState` type.
     - [ ] Implement a provider to share state across steps.
-- [ ] Task: Build the `SurveyStepper` layout component.
+- [x] Task: Build the `SurveyStepper` layout component. (1e1db02)
     - [ ] Implement paginated "Next" and "Back" navigation logic.
     - [ ] Create a visual progress indicator component.
 - [ ] Task: Conductor - User Manual Verification 'Phase 1: Form Engine & Base Layout' (Protocol in workflow.md)
