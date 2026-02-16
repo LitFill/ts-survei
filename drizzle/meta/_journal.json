@@ -15,6 +15,13 @@
       "when": 1771217881325,
       "tag": "0001_redundant_typhoid_mary",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1771218247522,
+      "tag": "0002_tan_newton_destine",
+      "breakpoints": true
     }
   ]
 }
