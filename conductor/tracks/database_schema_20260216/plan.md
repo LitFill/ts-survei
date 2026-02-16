@@ -18,7 +18,7 @@
 - [ ] Task: Conductor - User Manual Verification 'Phase 2: Survey & Submission Layer' (Protocol in workflow.md)
 
 ## Phase 3: LPJ Reporting & Attachments
-- [ ] Task: Implement `lpj_reports` and `attachments` table schemas.
+- [x] Task: Implement `lpj_reports` and `attachments` table schemas. (87b0c1b)
     - [ ] Write tests for LPJ report creation and attachment metadata.
     - [ ] Define tables in `src/db/schema/lpj.ts`, including transaction fields.
 - [ ] Task: Generate and apply initial database migrations.
