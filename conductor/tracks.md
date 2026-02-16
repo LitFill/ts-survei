@@ -5,6 +5,3 @@ This file tracks all major tracks for the project. Each track has its own detail
 ---
 
 ---
-
-- [x] **Track: Multi-step Survey Form Implementation**
-  *Link: [./tracks/survey_form_20260216/](./tracks/survey_form_20260216/)*
