@@ -17,7 +17,7 @@
     - [ ] Create `src/db/schema/relations.ts` to link surveys and submissions.
 - [ ] Task: Conductor - User Manual Verification 'Phase 2: Survey & Submission Layer' (Protocol in workflow.md)
 
-## Phase 3: LPJ Reporting & Attachments
+## Phase 3: LPJ Reporting & Attachments [checkpoint: 82e3cee]
 - [x] Task: Implement `lpj_reports` and `attachments` table schemas. (87b0c1b)
     - [ ] Write tests for LPJ report creation and attachment metadata.
     - [ ] Define tables in `src/db/schema/lpj.ts`, including transaction fields.
