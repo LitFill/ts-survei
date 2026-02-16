@@ -25,3 +25,6 @@
 - [x] Task: Finalize the submission review and completion screen. (b4f49a3)
     - [ ] Implement a "Summary" step for final verification before closing the survey.
 - [ ] Task: Conductor - User Manual Verification 'Phase 3: Step-by-Step Persistence' (Protocol in workflow.md)
+
+## Phase: Review Fixes
+- [x] Task: Apply review suggestions (a86e82b)
