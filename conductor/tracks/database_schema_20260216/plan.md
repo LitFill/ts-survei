@@ -10,7 +10,7 @@
 - [ ] Task: Conductor - User Manual Verification 'Phase 1: Drizzle Setup & Base Schema' (Protocol in workflow.md)
 
 ## Phase 2: Survey & Submission Layer
-- [ ] Task: Implement `surveys` and `submissions` table schemas.
+- [x] Task: Implement `surveys` and `submissions` table schemas. (795806d)
     - [ ] Write tests for survey configuration and submission links.
     - [ ] Define tables with a mix of relational and JSONB columns in `src/db/schema/surveys.ts`.
 - [ ] Task: Define database relations using Drizzle `relations` API.
