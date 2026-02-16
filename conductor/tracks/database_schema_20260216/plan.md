@@ -9,7 +9,7 @@
     - [ ] Define the table and export types in `src/db/schema/profiles.ts`.
 - [ ] Task: Conductor - User Manual Verification 'Phase 1: Drizzle Setup & Base Schema' (Protocol in workflow.md)
 
-## Phase 2: Survey & Submission Layer
+## Phase 2: Survey & Submission Layer [checkpoint: b38a3c0]
 - [x] Task: Implement `surveys` and `submissions` table schemas. (795806d)
     - [ ] Write tests for survey configuration and submission links.
     - [ ] Define tables with a mix of relational and JSONB columns in `src/db/schema/surveys.ts`.
