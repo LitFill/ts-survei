@@ -13,7 +13,7 @@
 - [x] Task: Implement text-based question components (Short Text, Paragraph). (5f30004)
     - [ ] Write tests for Zod validation of text inputs.
     - [ ] Create reusable shadcn/ui-based form fields.
-- [ ] Task: Integrate file upload component with Supabase Storage.
+- [x] Task: Integrate file upload component with Supabase Storage. (ec4d49c)
     - [ ] Implement the `FileUploader` component with progress feedback.
     - [ ] Write tests for successful upload and link generation.
 - [ ] Task: Conductor - User Manual Verification 'Phase 2: Dynamic Inputs & Validation' (Protocol in workflow.md)
