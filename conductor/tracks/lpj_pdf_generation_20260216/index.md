@@ -1,0 +1,5 @@
+# Track lpj_pdf_generation_20260216 Context
+
+- [Specification](./spec.md)
+- [Implementation Plan](./plan.md)
+- [Metadata](./metadata.json)
