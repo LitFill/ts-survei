@@ -19,7 +19,7 @@
 - [ ] Task: Conductor - User Manual Verification 'Phase 2: Dynamic Inputs & Validation' (Protocol in workflow.md)
 
 ## Phase 3: Step-by-Step Persistence
-- [ ] Task: Implement server actions for incremental survey saving.
+- [x] Task: Implement server actions for incremental survey saving. (35fabd4)
     - [ ] Create `saveSurveyStep` action in `src/app/(dashboard)/surveys/actions.ts`.
     - [ ] Ensure the action updates the `submissions` table in PostgreSQL via Drizzle.
 - [ ] Task: Finalize the submission review and completion screen.
