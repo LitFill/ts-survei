@@ -18,7 +18,7 @@
     - [ ] Write tests for successful upload and link generation.
 - [ ] Task: Conductor - User Manual Verification 'Phase 2: Dynamic Inputs & Validation' (Protocol in workflow.md)
 
-## Phase 3: Step-by-Step Persistence
+## Phase 3: Step-by-Step Persistence [checkpoint: 0aaf5b5]
 - [x] Task: Implement server actions for incremental survey saving. (35fabd4)
     - [ ] Create `saveSurveyStep` action in `src/app/(dashboard)/surveys/actions.ts`.
     - [ ] Ensure the action updates the `submissions` table in PostgreSQL via Drizzle.
