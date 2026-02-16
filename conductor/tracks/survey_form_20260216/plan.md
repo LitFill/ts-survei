@@ -10,7 +10,7 @@
 - [ ] Task: Conductor - User Manual Verification 'Phase 1: Form Engine & Base Layout' (Protocol in workflow.md)
 
 ## Phase 2: Dynamic Inputs & Validation
-- [ ] Task: Implement text-based question components (Short Text, Paragraph).
+- [x] Task: Implement text-based question components (Short Text, Paragraph). (5f30004)
     - [ ] Write tests for Zod validation of text inputs.
     - [ ] Create reusable shadcn/ui-based form fields.
 - [ ] Task: Integrate file upload component with Supabase Storage.
