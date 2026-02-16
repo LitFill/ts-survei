@@ -21,8 +21,19 @@ export function SurveyStepper({ steps }: { steps: Step[] }) {
 
   const methods = useForm({
     resolver: currentStepData.schema ? zodResolver(currentStepData.schema) : undefined,
-    defaultValues: data,
-    // Use reset to update defaultValues when data changes (e.g., from context)
+    defaultValues: useMemo(() => {
+      const defaults: Record<string, any> = { ...data };
+      if (currentStepData.schema) {
+        // Extract field names from schema to initialize with empty strings if missing
+        const shape = (currentStepData.schema as z.ZodObject<any>).shape;
+        Object.keys(shape).forEach((key) => {
+          if (defaults[key] === undefined) {
+            defaults[key] = '';
+          }
+        });
+      }
+      return defaults;
+    }, [data, currentStepData.schema]),
     values: data,
   });
 

@@ -40,9 +40,17 @@ export function TextQuestion({
           <FormDescription>{description}</FormDescription>
           <FormControl>
             {multiline ? (
-              <Textarea {...field} placeholder={placeholder} />
+              <Textarea
+                {...field}
+                value={field.value ?? ''}
+                placeholder={placeholder}
+              />
             ) : (
-              <Input {...field} placeholder={placeholder} />
+              <Input
+                {...field}
+                value={field.value ?? ''}
+                placeholder={placeholder}
+              />
             )}
           </FormControl>
           <FormMessage />
