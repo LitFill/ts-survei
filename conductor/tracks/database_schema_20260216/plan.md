@@ -13,7 +13,7 @@
 - [x] Task: Implement `surveys` and `submissions` table schemas. (795806d)
     - [ ] Write tests for survey configuration and submission links.
     - [ ] Define tables with a mix of relational and JSONB columns in `src/db/schema/surveys.ts`.
-- [ ] Task: Define database relations using Drizzle `relations` API.
+- [x] Task: Define database relations using Drizzle `relations` API. (7055900)
     - [ ] Create `src/db/schema/relations.ts` to link surveys and submissions.
 - [ ] Task: Conductor - User Manual Verification 'Phase 2: Survey & Submission Layer' (Protocol in workflow.md)
 
