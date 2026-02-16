@@ -1,4 +1,4 @@
-import { pgTable, text, timestamp, uuid, jsonb, pgEnum } from 'drizzle-orm/pg-core';
+import { pgTable, text, timestamp, uuid, jsonb, pgEnum, uniqueIndex } from 'drizzle-orm/pg-core';
 import { profiles } from './profiles';
 
 export const surveyStatusEnum = pgEnum('survey_status', ['draft', 'published', 'closed']);
@@ -23,6 +23,10 @@ export const submissions = pgTable('submissions', {
     .notNull(),
   answers: jsonb('answers').default({}).notNull(),
   createdAt: timestamp('created_at', { withTimezone: true, mode: 'date' }).defaultNow().notNull(),
+}, (table) => {
+  return {
+    surveyUserIdx: uniqueIndex('survey_user_idx').on(table.surveyId, table.userId),
+  };
 });
 
 export type Survey = typeof surveys.$inferSelect;
