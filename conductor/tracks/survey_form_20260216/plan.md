@@ -22,6 +22,6 @@
 - [x] Task: Implement server actions for incremental survey saving. (35fabd4)
     - [ ] Create `saveSurveyStep` action in `src/app/(dashboard)/surveys/actions.ts`.
     - [ ] Ensure the action updates the `submissions` table in PostgreSQL via Drizzle.
-- [ ] Task: Finalize the submission review and completion screen.
+- [x] Task: Finalize the submission review and completion screen. (b4f49a3)
     - [ ] Implement a "Summary" step for final verification before closing the survey.
 - [ ] Task: Conductor - User Manual Verification 'Phase 3: Step-by-Step Persistence' (Protocol in workflow.md)
