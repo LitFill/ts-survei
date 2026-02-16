@@ -4,7 +4,7 @@
 - [x] Task: Configure Drizzle Kit and establish connection to Supabase PostgreSQL. (f066428)
     - [ ] Create `drizzle.config.ts`.
     - [ ] Set up database connection utility in `src/db/index.ts`.
-- [ ] Task: Implement the `profiles` table schema.
+- [x] Task: Implement the `profiles` table schema. (bbc8879)
     - [ ] Write failing test to verify profile schema structure.
     - [ ] Define the table and export types in `src/db/schema/profiles.ts`.
 - [ ] Task: Conductor - User Manual Verification 'Phase 1: Drizzle Setup & Base Schema' (Protocol in workflow.md)
