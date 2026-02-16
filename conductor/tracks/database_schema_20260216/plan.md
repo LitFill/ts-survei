@@ -1,0 +1,27 @@
+# Implementation Plan - Core Database Schema & Drizzle Integration
+
+## Phase 1: Drizzle Setup & Base Schema
+- [x] Task: Configure Drizzle Kit and establish connection to Supabase PostgreSQL. (f066428)
+    - [ ] Create `drizzle.config.ts`.
+    - [ ] Set up database connection utility in `src/db/index.ts`.
+- [ ] Task: Implement the `profiles` table schema.
+    - [ ] Write failing test to verify profile schema structure.
+    - [ ] Define the table and export types in `src/db/schema/profiles.ts`.
+- [ ] Task: Conductor - User Manual Verification 'Phase 1: Drizzle Setup & Base Schema' (Protocol in workflow.md)
+
+## Phase 2: Survey & Submission Layer
+- [ ] Task: Implement `surveys` and `submissions` table schemas.
+    - [ ] Write tests for survey configuration and submission links.
+    - [ ] Define tables with a mix of relational and JSONB columns in `src/db/schema/surveys.ts`.
+- [ ] Task: Define database relations using Drizzle `relations` API.
+    - [ ] Create `src/db/schema/relations.ts` to link surveys and submissions.
+- [ ] Task: Conductor - User Manual Verification 'Phase 2: Survey & Submission Layer' (Protocol in workflow.md)
+
+## Phase 3: LPJ Reporting & Attachments
+- [ ] Task: Implement `lpj_reports` and `attachments` table schemas.
+    - [ ] Write tests for LPJ report creation and attachment metadata.
+    - [ ] Define tables in `src/db/schema/lpj.ts`, including transaction fields.
+- [ ] Task: Generate and apply initial database migrations.
+    - [ ] Run `drizzle-kit generate`.
+    - [ ] Run `drizzle-kit push` or `migrate` to update the Supabase instance.
+- [ ] Task: Conductor - User Manual Verification 'Phase 3: LPJ Reporting & Attachments' (Protocol in workflow.md)
